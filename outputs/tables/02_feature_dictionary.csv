@@ -1,0 +1,41 @@
+﻿group,feature,type,definition
+content,lcls3,categorical,TourAPI level-3 category code
+content,fam_bakery_dessert,binary,"menu mentions: 케이크, 소금빵, 티라미수, 아이스크림, 치즈케이크"
+content,fam_beef,binary,"menu mentions: 한우, 등심, 꽃등심, 안심, 육회, 소고기, 불고기, 차돌박이, 갈비살, 한우육회, 안창살, 생등심, 살치살, 한우불고기"
+content,fam_bone_soup,binary,"menu mentions: 갈비탕, 도가니탕"
+content,fam_bunsik,binary,menu mentions: 떡볶이
+content,fam_cafe_drink,binary,"menu mentions: 아메리카노, 라떼, 카페라떼, 에스프레소, 아인슈페너, 에이드, 커피, 카푸치노, 말차, 바닐라라떼, 밀크티, 대추차, 콜드브루"
+content,fam_chinese,binary,"menu mentions: 탕수육, 짜장면, 짬뽕, 삼선짬뽕, 간짜장, 동파육, 유린기"
+content,fam_cold_noodle,binary,"menu mentions: 물냉면, 비빔냉면, 냉면, 평양냉면, 회냉면, 콩국수, 막국수, 비빔국수, 밀면"
+content,fam_course,binary,"menu mentions: 코스요리, 코스, 런치코스, 오마카세"
+content,fam_cutlet_fried,binary,"menu mentions: 돈까스, 튀김"
+content,fam_dumpling,binary,"menu mentions: 만두국, 만두, 왕만두"
+content,fam_galbi,binary,"menu mentions: 생갈비, 양념갈비, 돼지갈비, 갈비찜"
+content,fam_gukbap,binary,"menu mentions: 설렁탕, 돼지국밥, 해장국, 순대국밥, 육개장, 술국, 순대국, 추어탕"
+content,fam_noodle_soup,binary,"menu mentions: 칼국수, 쌀국수, 우동"
+content,fam_offal,binary,menu mentions: 순대
+content,fam_pork,binary,"menu mentions: 수육, 삼겹살, 목살, 보쌈, 족발, 제육볶음, 항정살"
+content,fam_poultry,binary,menu mentions: 치킨
+content,fam_raw_fish,binary,"menu mentions: 회덮밥, 사시미, 초밥, 모듬회, 물회"
+content,fam_rice_dish,binary,"menu mentions: 볶음밥, 수육백반"
+content,fam_seafood,binary,"menu mentions: 낙지볶음, 해산물, 아구찜, 해물찜, 간장게장, 새우, 장어구이, 전복죽, 갈치조림, 보리굴비, 해물파전, 문어, 홍어삼합, 아귀찜, 해물, 고등어구이, 간장게장정식"
+content,fam_set_meal,binary,menu mentions: 정식
+content,fam_stew_hotpot,binary,"menu mentions: 김치찌개, 된장찌개, 감자탕, 삼계탕, 전골, 만두전골, 곱창전골, 매운탕"
+content,fam_western,binary,"menu mentions: 파스타, 스테이크, 샐러드, 피자, 샌드위치, 리조또, 트러플, 프렌치, 라자냐, 로제, 토스트, 라구, 마르게리따"
+content,topic_1,numeric,"overview topic share; top words: 전문점, 국물, 제공, 전통, 인기, 다양, 육수, 대표, 재료, 특징, 음식점, 식사, 일품, 식감, 자랑"
+content,topic_3,numeric,"overview topic share; top words: 공간, 디저트, 분위기, 다양, 음료, 인테리어, 여유, 편안, 레스토랑, 야외, 내부, 종류, 특별, 테라스, 마련"
+content,topic_4,numeric,"overview topic share; top words: 모임, 단체, 가족, 회식, 장소, 적합, 각종, 행사, 식사, 다양, 개별, 구성, 고급, 완비, 전문점"
+content,topic_5,numeric,"overview topic share; top words: 식당, 식사, 전문, 인기, 제공, 반찬, 기본, 판매, 출구, 밑반찬, 연계, 대표, 기사, 소스, 이름"
+ops,break_time,categorical,yes/no/unknown; break in opening hours
+ops,regular_closing,categorical,yes/no/unknown; weekly or monthly closing day
+ops,parking,categorical,yes/no/unknown
+ops,has_homepage,binary,homepage link present
+content,brand,categorical,flagship (본점) / branch (…점) / single; from restaurant name
+ops,open_hour,numeric,earliest opening time (hours)
+ops,close_hour,numeric,latest closing time (hours; after midnight = 24+)
+ops,dinner_only,binary,opens at 15:00 or later
+ops,last_order,binary,last order time stated
+ops,closed_monday,binary,Monday named as a closing day
+ops,closed_2plus_days,binary,two or more weekly closing days
+ops,holiday_closing,binary,closed on 설·추석·명절
+ops,homepage_type,categorical,none / instagram / other site

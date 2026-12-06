@@ -1,0 +1,68 @@
+{
+  "menu": {
+    "cat_cols": [
+      "lcls3"
+    ],
+    "asym_cols": [
+      "fam_bakery_dessert",
+      "fam_beef",
+      "fam_bone_soup",
+      "fam_bunsik",
+      "fam_cafe_drink",
+      "fam_chinese",
+      "fam_cold_noodle",
+      "fam_course",
+      "fam_cutlet_fried",
+      "fam_dumpling",
+      "fam_galbi",
+      "fam_gukbap",
+      "fam_noodle_soup",
+      "fam_offal",
+      "fam_pork",
+      "fam_poultry",
+      "fam_raw_fish",
+      "fam_rice_dish",
+      "fam_seafood",
+      "fam_set_meal",
+      "fam_stew_hotpot",
+      "fam_western"
+    ],
+    "k": 17,
+    "medoid_contentid": [
+      2903049,
+      2848050,
+      737570,
+      2838491,
+      851955,
+      850836,
+      836008,
+      2872442,
+      3443228,
+      2779136,
+      2869994,
+      2859951,
+      738667,
+      2816100,
+      2679810,
+      2849505,
+      2850269
+    ],
+    "michelin_like": [
+      0,
+      2
+    ]
+  },
+  "all": {
+    "k": 2,
+    "michelin_like": []
+  },
+  "settings": {
+    "k_range": [
+      2,
+      20
+    ],
+    "sil_tol": 0.02,
+    "n_seeds": 10,
+    "alpha": 0.05
+  }
+}

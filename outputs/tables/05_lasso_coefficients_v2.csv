@@ -1,0 +1,53 @@
+﻿,group,coef_std (all data),selection_freq
+cat=Cafe,category,-0.8555496113411457,1.0
+fam_bunsik,menu families,-0.21919162160913566,1.0
+fam_course,menu families,0.3227385148547768,1.0
+fam_offal,menu families,-0.27611172777672643,1.0
+dinner_only,operations,-0.3555484909085353,1.0
+topic_4,topics,-0.535917192227056,1.0
+fam_western,menu families,-0.48912992205289035,1.0
+fam_seafood,menu families,-0.2833303123436842,1.0
+fam_set_meal,menu families,-0.25051355398062475,1.0
+fam_poultry,menu families,-0.2310644492351895,1.0
+fam_pork,menu families,0.21212444358997717,1.0
+regular_closing=unknown,operations,-0.1394006050167938,0.98
+homepage_type=other,operations,0.15551046169051758,0.98
+cat=Western,category,0.3146921633456749,0.98
+fam_cafe_drink,menu families,-0.1930871418360948,0.96
+topic_1,topics,0.27830055577427465,0.96
+fam_rice_dish,menu families,-0.13300061377413042,0.96
+break_time=yes,operations,0.22269318208437783,0.96
+fam_raw_fish,menu families,-0.19893339793738912,0.96
+fam_galbi,menu families,0.16961818259533581,0.94
+hours_missing,operations,-0.10009194859509213,0.92
+cat=Chinese,category,0.1679904662097594,0.92
+closed_monday,operations,0.10811416182664242,0.92
+fam_chinese,menu families,-0.6390018252575981,0.9
+close_hour,operations,-0.18697696458510435,0.88
+homepage_type=instagram,operations,0.12997199785037042,0.88
+closed_2plus_days,operations,-0.11115980422238625,0.88
+last_order,operations,0.0,0.86
+open_hour,operations,0.08221716874709033,0.86
+fam_dumpling,menu families,0.08093658091411284,0.86
+fam_cold_noodle,menu families,0.04436647058442504,0.86
+fam_bone_soup,menu families,0.03612143371063541,0.84
+cat=other,category,-0.2904629679790961,0.84
+fam_noodle_soup,menu families,-0.14834497131412064,0.84
+fam_stew_hotpot,menu families,-0.04299209800364209,0.82
+cat=Korean,category,0.2361351866284942,0.82
+holiday_closing,operations,0.0,0.8
+regular_closing=yes,operations,0.04868114689691052,0.8
+brand=flagship,brand,0.0,0.8
+parking=yes,operations,-0.09610897375556056,0.78
+fam_beef,menu families,-0.01618137738948956,0.78
+topic_5,topics,-0.031141958888950678,0.74
+parking=unknown,operations,0.0,0.74
+brand=branch,brand,-0.0462613570286851,0.74
+cat=Asian/Ethnic,category,-0.2203142340210859,0.72
+fam_cutlet_fried,menu families,0.05391485955499913,0.72
+cat=Foreign (other),category,-0.14182557994303027,0.66
+fam_gukbap,menu families,-0.0005324167223754584,0.66
+topic_3,topics,0.07277211474539293,0.58
+cat=Bunsik,category,-0.12901489536326965,0.5
+cat=Japanese,category,0.0,0.4
+break_time=unknown,operations,-0.010041081402259677,0.32

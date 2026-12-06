@@ -1,0 +1,6 @@
+﻿,eigenvalue,variance_share,top_positive_loadings,top_negative_loadings,odds_ratio_per_sd,wald_p
+PC1,4.154545301568259,0.07835012319403993,"topic_3 0.41, cat=Cafe 0.40, fam_cafe_drink 0.38, fam_bakery_dessert 0.22","cat=Korean -0.37, topic_1 -0.21, topic_5 -0.16, fam_pork -0.15",0.45054808686146186,0.0007412123883853145
+PC2,2.6706343836204014,0.05036520672524901,"cat=Western 0.29, break_time=yes 0.28, open_hour 0.26, fam_western 0.24","cat=Korean -0.20, fam_gukbap -0.19, fam_cafe_drink -0.17, topic_1 -0.17",0.993722904564771,0.9684571065500607
+PC3,2.37219734342546,0.04473701466868103,"regular_closing=yes 0.36, closed_monday 0.28, cat=Bunsik 0.26, fam_bunsik 0.24","parking=yes -0.25, close_hour -0.20, fam_beef -0.19, fam_galbi -0.19",1.1706697626138869,0.2884468868518053
+PC4,2.0410124044437024,0.03849123350956446,"cat=Chinese 0.55, fam_chinese 0.55, fam_rice_dish 0.16, topic_4 0.09","cat=Western -0.24, regular_closing=yes -0.22, closed_monday -0.21, closed_2plus_days -0.19",0.5919825368157843,0.017779802653007753
+PC5,1.9361004384381784,0.03651271002157676,"fam_bunsik 0.44, cat=Bunsik 0.40, fam_western 0.28, cat=Western 0.26","regular_closing=yes -0.26, closed_2plus_days -0.21, closed_monday -0.21, open_hour -0.19",0.8258942933873993,0.2142851497474334
