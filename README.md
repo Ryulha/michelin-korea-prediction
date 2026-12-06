@@ -1,7 +1,6 @@
 # Where Would the Michelin Guide Go Next?
 
 > **Archive** — Analysis code from a team course project for *Data Mining for Technology Management* (CTM3027, Fall 2026).
-> Kept as submitted; no longer maintained.
 
 ## About
 This was a three-person team project. I was responsible for the data analysis — data collection
